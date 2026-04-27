@@ -4,13 +4,13 @@ hello! im using fusion for 2 projects of mine. overlayed snow, and overlayed sno
 assets/
 └── minecraft/
     └── fusion/model_modifiers/bocks/snow.json
-    └── models/models/blocks/snow_overlay_modded
+    └── models/models/blocks/snow_overlay_modded.json
     └── textures/block/snow/
                       └── snow_overlay_modded.png
                       └── snow_overlay_modded.png.mcmeta
 └── mod_compat/
     └── fusion/model_modifiers/bocks/snow.json
-    └── models/models/blocks/snow_overlay_modded
+    └── models/models/blocks/snow_overlay_modded.json
     └── textures/block/snow/
                       └── snow_overlay_modded.png
                       └── snow_overlay_modded.png.mcmeta
