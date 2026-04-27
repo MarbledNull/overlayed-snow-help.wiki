@@ -1,3 +1,26 @@
+hello! im using fusion for 2 projects of mine. overlayed snow, and overlayed snow mod support. i ran into an issue with the mod support vers where everything breaks when 1 of the 2 supported mods are not present. this is how the pack is structured
+
+```
+assets/
+└── minecraft/
+    └── fusion/model_modifiers/bocks/snow.json
+    └── models/models/blocks/snow_overlay_modded
+    └── textures/block/snow/
+                      └── snow_overlay_modded.png
+                      └── snow_overlay_modded.png.mcmeta
+└── mod_compat/
+    └── fusion/model_modifiers/bocks/snow.json
+    └── models/models/blocks/snow_overlay_modded
+    └── textures/block/snow/
+                      └── snow_overlay_modded.png
+                      └── snow_overlay_modded.png.mcmeta
+pack.png
+pack.mcmeta
+```
+
+not really organized, and some things arent needed im sure. anyways, here is my snow_overlay_modded.json
+
+snow_overlay_modded.json
 ```json
 {
 	"loader": "fusion:model",
