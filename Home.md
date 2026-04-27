@@ -69,3 +69,5 @@ snow_overlay_modded.json
 	]
 }
 ```
+
+i know this current setup doesnt work as the block ids in the snow_overlay_modded.json will break the pack when 1 of the 2 mods arent present. what im trying to figure out is how to fix that and structure is so that it works when either or of the support mods are present.
